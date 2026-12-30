@@ -3,6 +3,9 @@
 Reusable GitHub Actions workflows for independently versioned TradeJS strategy
 repositories and explicitly selected packages in the TradeJS monorepo.
 
+Passing CI checks does not establish that a strategy will be profitable.
+See [Trading risks](https://docs.tradejs.dev/introduction/trading-risks).
+
 Callers must pin the stable `v1` ref rather than `main`:
 
 ```yaml
